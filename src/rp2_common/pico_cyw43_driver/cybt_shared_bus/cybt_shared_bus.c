@@ -11,6 +11,7 @@
 
 #include "cyw43_btbus.h"
 #include "cyw43_ll.h"
+#include <pico/platform/panic.h>
 #include "cyw43_config.h"
 #include "cybt_shared_bus_driver.h"
 

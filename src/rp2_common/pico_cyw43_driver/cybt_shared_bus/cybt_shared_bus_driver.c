@@ -10,6 +10,7 @@
 #include <string.h>
 
 #include "cyw43_ll.h"
+#include <pico/platform/panic.h>
 #include "cybt_shared_bus_driver.h"
 #include "cybt_logging.h"
 
